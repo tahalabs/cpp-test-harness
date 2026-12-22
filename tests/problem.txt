@@ -1,0 +1,16 @@
+Sample Problem: Sum and Max
+
+Read a number N, then read N integers.
+Print their sum and the largest one, like this:
+
+Sum: 15
+Max: 5
+
+If N is 0, print 0 for both.
+
+What each test checks:
+  Test 1  normal numbers
+  Test 2  all negative numbers
+  Test 3  only one number
+  Test 4  N is 0 (edge case)
+  Test 5  sum is bigger than int (edge case)
