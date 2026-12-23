@@ -8,6 +8,7 @@ COMSATS University Islamabad, Department of Computer Science
 |---|---|---|
 | Muhammad Taha | FA24-BCS-085 | BCS-5A |
 | Muhammad Haris Amanat | FA24-BCS-067 | BCS-5A |
+| Muhammad Ibrahim | FA24-BCS-073 | BCS-5A |
 
 **Submitted to:** Ma'am Zahida Walayat
 
