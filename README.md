@@ -1,9 +1,14 @@
 # Automated Test Harness for C++ Programs
 
 CSC322 Operating Systems, Terminal Project
+
 COMSATS University Islamabad, Department of Computer Science
 
-**Student:** Muhammad Taha (FA24-BCS-085), BCS-5A
+| Group Member | Registration No | Class |
+|---|---|---|
+| Muhammad Taha | FA24-BCS-085 | BCS-5A |
+| Muhammad Haris Amanat | FA24-BCS-067 | BCS-5A |
+
 **Submitted to:** Ma'am Zahida Walayat
 
 This is a Bash tool that checks C++ programs of students automatically. It compiles every program, runs it on ready made inputs, compares the output with the correct output, gives marks and makes a summary report of the whole class.
@@ -145,7 +150,7 @@ When a program ends, Linux gives an exit code. If a signal killed the program, t
 
 ## Sample Programs
 
-The sample question is: read N numbers, then print their sum and max. These 8 programs are written by me with different mistakes, to show that the tool catches all of them.
+The sample question is: read N numbers, then print their sum and max. These 8 programs are written by us with different mistakes, to show that the tool catches all of them.
 
 | File | What is in it | Result |
 |---|---|---|

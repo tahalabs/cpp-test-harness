@@ -1,7 +1,8 @@
 #!/bin/bash
 # Automated Test Harness for C++ Programs
 # CSC322 Operating Systems, Terminal Project
-# Muhammad Taha (FA24-BCS-085)
+# Group: Muhammad Taha (FA24-BCS-085), Muhammad Haris Amanat (FA24-BCS-067)
+# Class: BCS-5A
 
 # ---------- Settings ----------
 SUBMIT_DIR="submissions"
